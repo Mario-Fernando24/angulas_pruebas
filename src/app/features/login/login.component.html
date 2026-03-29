@@ -1,0 +1,32 @@
+<div class="login-container">
+  <div class="logo">
+    <img src="https://i.postimg.cc/NFrtJ2W2/20251217-banner-abonos.png" alt="logo" />
+  </div>
+
+  <h2>Bienvenido</h2>
+  <p class="subtitle">Inicia sesión para continuar</p>
+
+  <div *ngIf="error" class="error-box">
+    {{ error }}
+  </div>
+
+  <form [formGroup]="form" (ngSubmit)="login()">
+    <div class="form-group">
+      <label class="title">Correo Electrónico</label>
+      <input formControlName="email" placeholder="Ingreso tu correo electrónico">
+    </div>
+
+    <div class="form-group">
+      <label class="title">Contraseña</label>
+      <input type="password" formControlName="password" placeholder="Ingreso tu contraseña">
+    </div>
+
+    <button type="submit" class="btn-login">
+      Iniciar Sesión <span class="arrow">→</span>
+    </button>
+    
+    <div class="divider">
+      <span>O continúa con</span>
+    </div>
+  </form>
+</div>

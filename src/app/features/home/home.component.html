@@ -1,0 +1,39 @@
+<div class="home-container">
+
+  <h2>Órdenes</h2>
+
+  <div *ngIf="loading" class="loading">
+    Cargando órdenes...
+  </div>
+
+  <div class="table-card" *ngIf="!loading && ordenes.length > 0">
+
+    <table>
+      <thead>
+        <tr>
+          <th># Orden</th>
+          <th>Tipo</th>
+          <th>Estado</th>
+          <th>Cliente</th>
+          <th>Teléfono</th>
+          <th>Fecha</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <app-orden-item
+          *ngFor="let orden of ordenes"
+          [orden]="orden"
+          (verOrden)="onVerOrden($event)">
+        </app-orden-item>
+      </tbody>
+    </table>
+
+  </div>
+
+  <div *ngIf="!loading && ordenes.length === 0" class="empty">
+    No hay órdenes disponibles
+  </div>
+
+</div>

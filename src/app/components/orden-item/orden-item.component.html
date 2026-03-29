@@ -1,0 +1,24 @@
+<tr>
+  <td>{{ orden.id }}</td>
+  <td>{{ orden.tipo }}</td>
+
+  <td>
+    <span 
+      class="badge"
+      [ngClass]="{
+        'programada': orden.estado === 'PROGRAMADA',
+        'finalizada': orden.estado === 'FINALIZADA'
+      }">
+      {{ orden.estado }}
+    </span>
+  </td>
+
+  <td>{{ orden.cliente }}</td>
+  <td>{{ orden.telefono }}</td>
+  <td>{{ orden.fecha }}</td>
+
+  <td class="acciones">
+    <button class="btn ver" (click)="ver()">Ver</button>
+    <button class="btn editar">Editar</button>
+  </td>
+</tr>

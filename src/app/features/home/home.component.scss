@@ -1,0 +1,117 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #f8f9fc;
+  padding: 40px;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Contenedor principal */
+.home-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Título */
+h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* Card */
+.table-card {
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 25px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+/* Encabezado */
+thead {
+  background-color: #f4f6fb;
+}
+
+th {
+  text-align: left;
+  padding: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+}
+
+/* Celdas */
+td {
+  padding: 16px;
+  font-size: 14px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Hover */
+tr:hover {
+  background-color: #fafafa;
+}
+
+/* Badge */
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.programada {
+  background-color: #fff4e5;
+  color: #ff9800;
+}
+
+.finalizada {
+  background-color: #e6f7ee;
+  color: #2e7d32;
+}
+
+/* Acciones */
+.acciones {
+  display: flex;
+  gap: 10px;
+}
+
+/* Botones */
+.btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.ver {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.editar {
+  background-color: #ede7f6;
+  color: #5e35b1;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+}
+
+/* Vacío */
+.empty {
+  text-align: center;
+  color: #aaa;
+}

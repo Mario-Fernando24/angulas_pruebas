@@ -1,0 +1,134 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f8f9fc; /* Fondo claro sutil */
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2D5A43; /* Verde bosque */
+    margin-bottom: 20px;
+}
+
+.error-box{
+    background-color: #f8d7da; /* Fondo rojo claro */
+    color: #721c24; /* Texto rojo oscuro */
+    border: 1px solid #f5c6cb; /* Borde rojo suave */
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  border-radius: 35px; /* Bordes muy redondeados como la imagen */
+  background: #ffffff;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.logo img {
+  width: 300px;
+  margin-bottom: 15px;
+  border-radius: 20px; /* Bordes redondeados para la imagen */
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  color: #757575;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  margin-bottom: 8px;
+  margin-left: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 30px; /* Estilo píldora */
+  border: 1px solid #f0f0f0;
+  background-color: #fcfcfc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2D5A43;
+  background-color: #fff;
+}
+
+.forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  color: #7a4a4a; /* Tono rojizo suave del diseño */
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 30px;
+  background: #2D5A43; /* Verde bosque */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s;
+}
+
+.btn-login:hover {
+  background: #244936;
+  transform: translateY(-1px);
+}
+
+/* Divisor inferior */
+.divider {
+  margin-top: 30px;
+  position: relative;
+  border-bottom: 1px solid #eee;
+}
+
+.divider span {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  padding: 0 10px;
+  font-size: 12px;
+  color: #aaa;
+}
